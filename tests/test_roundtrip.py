@@ -25,6 +25,13 @@ CPI_TERM_1 = "{fdc849e2-24c2-4da0-8749-c89aab1818c9}"  # name="1", top
 CPI_TERM_2 = "{b94d18f8-9ad7-4c6a-a10c-1edd09d97b4f}"  # name="2", bottom
 
 
+def load_cpi():
+    if CPI.is_file():
+        return ElementDefinition.load(CPI)
+    # The neutral golden fixture already embeds the same licensed symbol.
+    return QetProject.open(GOLDEN).collection["import/cpi.elmt"]
+
+
 def snapshot(prj: QetProject):
     """Order-independent semantic core of a project."""
     d = prj.diagram(0)
@@ -62,8 +69,8 @@ class BuildFromScratch(unittest.TestCase):
     def build(self) -> QetProject:
         prj = QetProject.new("api test")
         d = prj.diagram(0)
-        b1 = d.place_element(CPI, x=200, y=200, label="-B1", prefix="B")
-        b2 = d.place_element(CPI, x=200, y=320, label="-B2", prefix="B")
+        b1 = d.place_element(load_cpi(), x=200, y=200, label="-B1", prefix="B")
+        b2 = d.place_element(load_cpi(), x=200, y=320, label="-B2", prefix="B")
         d.connect(b1.terminal("2"), b2.terminal("1"), num="101")
         return prj
 
@@ -112,7 +119,7 @@ class BuildFromScratch(unittest.TestCase):
             reopened.diagram(0).attrs.get("titleblocktemplate"), "tb_test")
 
     def test_terminal_lookup(self):
-        defn = ElementDefinition.load(CPI)
+        defn = load_cpi()
         self.assertEqual(defn.terminal("1").uuid, CPI_TERM_1)
         self.assertEqual(defn.terminal(0).uuid,
                          defn.terminals[0].uuid)

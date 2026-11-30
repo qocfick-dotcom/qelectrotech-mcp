@@ -3,6 +3,7 @@
 日期：2026-11-30。环境：Windows、Python 3.14、配置后的 QET CLI 和 PDF 导出构建。
 
 - 自动化测试：39 passed，2 skipped。跳过的两项依赖未发布的外部 parts 工程样本。
+- 未配置外部元件库时：29 passed，12 skipped；模型往返测试使用已内嵌的中性元件。
 - 原生关联样例：2 页、1 对 next_report/previous_report、双向 UUID 检查通过。
 - 真实 QET 加载校验和网表导出：通过。
 - PDF 导出及 A3 转换：420 × 297 mm，保留 2 个双向内部链接。
