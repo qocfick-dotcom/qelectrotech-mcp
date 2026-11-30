@@ -1,0 +1,35 @@
+{
+  "_comment": "IEC 检查规则资料(对应 docs/QET绘图规范_IEC_AI执行版_3.md)。程式逻辑在 server.py check_iec_compliance,此档提供可调的字母表/禁用缩写/颜色/号段。",
+  "valid_categories": {
+    "Q": "动力开关/保护切换",
+    "F": "保护装置(熔丝/断路器/积热)",
+    "K": "继电器/接触器",
+    "T": "变压器/变换器",
+    "G": "电源供应",
+    "M": "电动机",
+    "S": "操作/感测开关",
+    "B": "感测转换器",
+    "P": "显示装置",
+    "H": "信号装置",
+    "X": "端子/连接器",
+    "W": "电缆/导线",
+    "A": "组合装置(PLC/驱动器)",
+    "U": "变流装置(VFD/伺服)",
+    "E": "其他电气"
+  },
+  "forbidden_abbrev": ["MC", "THRY", "THR", "CR", "MS", "MCCB", "MCB", "ELB", "PB", "LS", "PL"],
+  "conductor_colors": {
+    "power": "#000000",
+    "ac_control": "#FF0000",
+    "dc_control": "#00008B",
+    "neutral": "#ADD8E6",
+    "pe": "#008000",
+    "live_after_off": "#FF8C00"
+  },
+  "wire_number_ranges": {
+    "ac_control": [100, 199],
+    "dc_24v": [200, 299],
+    "dc_0v": [300, 399],
+    "analog": [400, 499]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "qet-project/1",
+  "project_code": "TEMPLATE",
+  "title": "",
+  "stage": "awaiting_inputs",
+  "source_mode": "script",
+  "source_entry": "03_source/build_project.py",
+  "requirements": {
+    "editable_qet": true,
+    "native_interruption_links": true,
+    "clickable_final_pdf": true,
+    "paper": "A3 landscape",
+    "language": "zh-CN",
+    "unresolved_connections": "preserve_and_report"
+  },
+  "paths": {
+    "inputs": "01_inputs",
+    "analysis": "02_analysis",
+    "source": "03_source",
+    "qet": "04_qet",
+    "exports": "05_exports",
+    "review": "06_review",
+    "delivery": "07_delivery"
+  },
+  "scope": {
+    "input_pages": null,
+    "included_pages": [],
+    "excluded_pages_with_reasons": []
+  },
+  "status_note": "尚未开始绘图。先理解输入并规划中断点，不能把模板当成完成的工程。"
+}

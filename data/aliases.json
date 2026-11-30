@@ -1,0 +1,93 @@
+{
+ "_comment": "已验证可用的「角色 → 元件」对照。端子节距 20px、端子可接线都确认过(马达 DOL 回路实战)。zh 为搜寻时可命中的角色名。",
+ "motor_3ph": {
+  "zh": "三相马达",
+  "path": "10_electric/10_allpole/391_consumers_actuators/10_engines/moteur_tri.elmt",
+  "terminals": "U1/V1/W1 上方 20px 节距 + PE",
+  "verified": true
+ },
+ "motor_breaker_3p": {
+  "zh": "马达断路器",
+  "path": "10_electric/10_allpole/200_fuses_protective_gears/12_magneto_thermal_circuit_breakers/fa4202_disjoncteur_moteur_3p.elmt",
+  "terminals": "1/3/5 上、2/4/6 下,节距 20px,具名",
+  "verified": true
+ },
+ "contactor_power_4p": {
+  "zh": "接触器主触点",
+  "path": "10_electric/10_allpole/310_relays_contactors_contacts/02_contacts_cross_referencing/02_power_contacts/com_puiss6.elmt",
+  "terminals": "4 极无名端子,x=-30/-10/10/30、上 y=-20 下 y=20;idx 0/1=第一极",
+  "verified": true
+ },
+ "thermal_relay_3p": {
+  "zh": "热继电器",
+  "path": "10_electric/10_allpole/200_fuses_protective_gears/30_thermal_relays/relais_therm4_wide.elmt",
+  "terminals": "3 极无名,节距 20px;注意 idx:0/1@x0、4/5@x20、2/3@x40",
+  "verified": true
+ },
+ "thermal_nc_contact": {
+  "zh": "热继常闭触点",
+  "path": "10_electric/10_allpole/310_relays_contactors_contacts/02_contacts_cross_referencing/15_protection_contacts/act_thermique_nf_esclave.elmt",
+  "terminals": "无名 2 端子,idx0 上/idx1 下",
+  "verified": true
+ },
+ "pushbutton_no": {
+  "zh": "启动按钮 常开按钮",
+  "path": "10_electric/10_allpole/380_signaling_operating/20_push_buttons/poussoir.elmt",
+  "terminals": "无名 2 端子,idx0 上/idx1 下",
+  "verified": true
+ },
+ "pushbutton_nc": {
+  "zh": "停止按钮 常闭按钮",
+  "path": "10_electric/10_allpole/380_signaling_operating/20_push_buttons/poussoir_nf.elmt",
+  "terminals": "无名 2 端子,idx0 上/idx1 下",
+  "verified": true
+ },
+ "aux_contact_no": {
+  "zh": "辅助常开触点 自保持触点",
+  "path": "10_electric/10_allpole/310_relays_contactors_contacts/02_contacts_cross_referencing/01_auxiliary_contacts/con_simple.elmt",
+  "terminals": "无名 2 端子,idx0 上/idx1 下",
+  "verified": true
+ },
+ "aux_contact_nc": {
+  "zh": "辅助常闭触点",
+  "path": "10_electric/10_allpole/310_relays_contactors_contacts/02_contacts_cross_referencing/01_auxiliary_contacts/con_simple_nf.elmt",
+  "terminals": "无名 2 端子,idx0 上/idx1 下(已验证)",
+  "verified": true
+ },
+ "contactor_coil": {
+  "zh": "接触器线圈",
+  "path": "10_electric/10_allpole/310_relays_contactors_contacts/01_coils/bobine3.elmt",
+  "terminals": "A1 上 / A2 下,具名",
+  "verified": true
+ },
+ "indicator_lamp_flash": {
+  "zh": "闪光指示灯",
+  "path": "10_electric/10_allpole/380_signaling_operating/11_optical_signaling/voyant_flash.elmt",
+  "terminals": "A1 上 / A2 下,具名",
+  "verified": true
+ },
+ "guard_isolation_cpi": {
+  "zh": "绝缘监视器",
+  "path": "10_electric/99_miscellaneous_unsorted/cpi.elmt",
+  "terminals": "1 上 / 2 下,具名",
+  "verified": true
+ },
+ "emergency_stop": {
+  "zh": "急停按钮 紧急停止 急停",
+  "path": "10_electric/10_allpole/380_signaling_operating/20_push_buttons/arret_urgence_verrou.elmt",
+  "terminals": "无名 2 端子 idx0 上/idx1 下;急停为常闭 NC(ISO 13850)",
+  "verified": true
+ },
+ "terminal_block": {
+  "zh": "端子台 端子 -X",
+  "path": "10_electric/10_allpole/130_terminals_terminal_strips/borne_continuite.elmt",
+  "terminals": "无名 2 端子 idx0 上(n)/idx1 下(s),直通式",
+  "verified": true
+ },
+ "terminal_corner": {
+  "zh": "转角端子 L型端子",
+  "path": "10_electric/10_allpole/130_terminals_terminal_strips/borne_3.elmt",
+  "terminals": "无名 2 端子 idx0 上(n)/idx1 左(w),L 型转角",
+  "verified": true
+ }
+}

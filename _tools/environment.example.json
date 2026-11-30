@@ -1,0 +1,12 @@
+{
+  "schema": "qet-workspace-environment/1",
+  "workspace_root": ".",
+  "qet_repo": ".",
+  "qet_binary": "vendor/qet-cli/qelectrotech.exe",
+  "qet_export_binary": "vendor/qet-export/QElectroTech.exe",
+  "elements_dir": "vendor/qet-cli/elements",
+  "font_dir": "C:/Windows/Fonts",
+  "pdftoppm": "vendor/poppler/bin/pdftoppm.exe",
+  "python": "vendor/python/python.exe",
+  "titleblock": "_assets/titleblocks/iso7200_a3_zhcn.titleblock"
+}

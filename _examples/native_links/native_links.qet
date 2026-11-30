@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='utf-8'?>
+<project title="Native folio reference capability probe" version="0.100.0">
+  <diagram cols="16" colsize="100" rows="10" rowsize="101" author="qet-mcp" date="null" order="1" title="Origin">
+    <elements>
+      <element uuid="{b577249c-a041-4530-ab72-3b34a96a258c}" type="embed://import/02going_arrow.elmt" x="400" y="300" orientation="0" z="10" prefix="" freezeLabel="false">
+        <links_uuids>
+          <link_uuid uuid="{87108400-038d-46b1-a706-adf4a9cdbec5}" />
+        </links_uuids>
+        <elementInformations />
+        <dynamic_texts>
+          <dynamic_elmt_text x="6" y="-11.5" z="3" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" text_from="ElementInfo" uuid="{14b6a1ba-607e-4c4a-b145-b1b8b2c879fe}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+          </dynamic_elmt_text>
+        </dynamic_texts>
+      </element>
+    </elements>
+    <conductors />
+  </diagram>
+  <diagram cols="16" colsize="100" rows="10" rowsize="101" author="qet-mcp" date="null" order="2" title="Destination">
+    <elements>
+      <element uuid="{87108400-038d-46b1-a706-adf4a9cdbec5}" type="embed://import/01coming_arrow.elmt" x="700" y="500" orientation="0" z="10" prefix="" freezeLabel="false">
+        <links_uuids>
+          <link_uuid uuid="{b577249c-a041-4530-ab72-3b34a96a258c}" />
+        </links_uuids>
+        <elementInformations />
+        <dynamic_texts>
+          <dynamic_elmt_text x="-12" y="-11.5" z="3" text_width="-1" Halignment="AlignRight" Valignment="AlignTop" frame="false" rotation="0" text_from="ElementInfo" uuid="{994b2679-6a0b-4e98-9547-cf27b18c9b62}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+          </dynamic_elmt_text>
+        </dynamic_texts>
+      </element>
+    </elements>
+    <conductors />
+  </diagram>
+  <collection>
+    <category name="import">
+      <element name="01coming_arrow.elmt">
+        <definition version="0.100.0" type="element" link_type="previous_report" width="30" height="20" hotspot_x="6" hotspot_y="10">
+          <uuid uuid="{52169153-2558-21ab-63ec-96ce53bfc7c1}" />
+          <names>
+            <name lang="ar">الصفحة السابقة</name>
+            <name lang="ca">Enllaç entrant</name>
+            <name lang="cs">Předchozí list</name>
+            <name lang="de">Vorherige Folie</name>
+            <name lang="el">Προηγούμενη σελίδα</name>
+            <name lang="en">Coming arrow</name>
+            <name lang="es">folio anterior</name>
+            <name lang="fr">Folio précédent</name>
+            <name lang="hu">Beérkező hivatkozás</name>
+            <name lang="it">Foglio precedente</name>
+            <name lang="nl">Referentie Vorig</name>
+            <name lang="pl">Wejście adresowe</name>
+            <name lang="ru">Предыдущая страница</name>
+            <name lang="zh">01引入箭头</name>
+            <name lang="zh_TW">01引入箭頭</name>
+          </names>
+          <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+          <description>
+            <polygon x1="-1" y1="-4" x2="-1" y2="4" x3="9" y3="0" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+            <line x1="9" y1="0" x2="12" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+            <dynamic_text x="-12" y="-11.5" z="3" text_width="-1" Halignment="AlignRight" Valignment="AlignTop" frame="false" rotation="0" text_from="ElementInfo" uuid="{8ec41ce2-36d6-4fe3-b299-c8a48cb2182c}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+              <text />
+              <info_name>label</info_name>
+            </dynamic_text>
+            <terminal uuid="{d7fd0bec-9f05-4651-a50b-29d7ffabeb41}" name="1" x="13" y="0" orientation="e" type="Generic" />
+          </description>
+        </definition>
+      </element>
+      <element name="02going_arrow.elmt">
+        <definition version="0.80" type="element" link_type="next_report" width="30" height="20" hotspot_x="23" hotspot_y="10">
+          <uuid uuid="{5ec3a096-68e7-9b2c-d1b8-b960176e2512}" />
+          <names>
+            <name lang="ar">الصفحة التالية</name>
+            <name lang="ca">Enllaç sortint</name>
+            <name lang="cs">Další list</name>
+            <name lang="de">Nächste Folie</name>
+            <name lang="el">Επόμενη σελίδα</name>
+            <name lang="en">Going arrow</name>
+            <name lang="es">Folio siguiente</name>
+            <name lang="fr">Folio suivant</name>
+            <name lang="hu">Elmenő hivatkozás</name>
+            <name lang="it">Foglio successivo</name>
+            <name lang="nl">Referentie volgend</name>
+            <name lang="pl">Wyjście adresowe</name>
+            <name lang="ru">Следующая страница</name>
+            <name lang="zh">02引出箭头</name>
+            <name lang="zh_TW">02引出箭頭</name>
+          </names>
+          <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+          <description>
+            <polygon x1="-9" y1="-4" x2="-9" y2="4" x3="2" y3="0" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+            <line x1="-9" y1="0" x2="-12" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+            <dynamic_text x="6" y="-11.5" z="3" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" text_from="ElementInfo" uuid="{93888a84-3ffd-438d-acef-5396acba0750}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+              <text />
+              <info_name>label</info_name>
+            </dynamic_text>
+            <terminal uuid="{975add6f-4ba5-44af-a4c0-e1f1c2024601}" name="1" x="-13" y="0" orientation="w" type="Generic" />
+          </description>
+        </definition>
+      </element>
+    </category>
+  </collection>
+</project>
