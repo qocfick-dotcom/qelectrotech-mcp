@@ -1,4 +1,8 @@
-# QET Toolkit
+# QElectroTech MCP — 电气图工程工具集
+
+Python toolkit and MCP server for QElectroTech: editable electrical schematics, layout checks, cross-page links and PDF export.
+
+仓库：[qelectrotech-mcp](https://github.com/qocfick-dotcom/qelectrotech-mcp)（原名 `qet-toolkit`，原展示名 QET Toolkit）。Python 模块、`server.py` 入口和环境变量沿用原名称，已有安装无需因仓库改名而重新配置。
 
 面向 QElectroTech 的 Python / MCP 电气图工具集，包含可编辑工程建模、
 布局与语义检查、工作区模板、真实 QET 导出、原生跨页关联审查，以及保留 PDF 跳转的 A3 转换。
@@ -59,3 +63,8 @@ python _tools/audit_links.py _examples/native_links/native_links.qet --require-n
 可选外部 parts 回归工程通过 QET_PARTS_TEST_FIXTURE 指定，不纳入公共仓库。
 自动检查不能替代逐页视觉复核或电气设计审核。
 本次发布的实际验证范围见 [VALIDATION.md](docs/VALIDATION.md)。
+
+## 相关工程工具
+
+- [SuperPLC — Siemens TIA Portal MCP](https://github.com/qocfick-dotcom/siemens-tia-portal-mcp)：西门子博图 PLC、硬件、VCI 与 HMI 工程自动化。
+- [SuperEBPro — Weintek EasyBuilder Pro MCP](https://github.com/qocfick-dotcom/weintek-easybuilder-mcp)：威纶通 HMI 工程生成、界面改版、JS 接入与离线验证。
